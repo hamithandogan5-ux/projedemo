@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Restorasyon - Geçmişi Gelecekle Buluşturun</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="logo">AI Restorasyon</div>
+            <div class="nav-links">
+                <a href="#home">Ana Sayfa</a>
+                <a href="#showcase">Galeri</a>
+                <a href="#contact" class="btn-primary">İletişim</a>
+            </div>
+        </nav>
+
+        <!-- Main Interface -->
+        <main id="app-interface" class="interface-section">
+
+            <!-- Upload Zone -->
+            <div id="upload-container" class="upload-zone">
+                <div class="upload-content">
+                    <div id="upload-prompt">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="upload-icon">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                            <polyline points="17 8 12 3 7 8" />
+                            <line x1="12" y1="3" x2="12" y2="15" />
+                        </svg>
+                        <h3>Görseli Buraya Sürükleyin</h3>
+                        <p>veya dosya seçmek için tıklayın</p>
+                    </div>
+
+                    <div id="file-ready" class="hidden">
+                        <div class="file-info">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path>
+                                <polyline points="13 2 13 9 20 9"></polyline>
+                            </svg>
+                            <p id="file-name" style="margin: 1rem 0; font-size: 1.1rem;">dosya.jpg</p>
+                        </div>
+                        <button id="transform-btn" class="btn-primary-lg">DÖNÜŞTÜR</button>
+                    </div>
+
+                    <input type="file" id="file-input" accept="image/*" hidden>
+                </div>
+            </div>
+
+            <!-- Preloader / Scanning -->
+            <div id="processing-view" class="processing-container hidden">
+                <div class="scanner"></div>
+                <p class="status-text">Yapay Zeka Analiz Ediyor...</p>
+            </div>
+
+            <!-- Result Comparer -->
+            <div id="result-view" class="result-container hidden">
+                <div class="comparison-slider" id="comparison-slider">
+                    <div class="img-wrapper before">
+                        <img id="img-before" src="" alt="Before">
+                        <span class="label">Öncesi</span>
+                    </div>
+                    <div class="img-wrapper after" style="width: 50%;">
+                        <img id="img-after" src="" alt="After">
+                        <span class="label">Sonrası (AI)</span>
+                    </div>
+                    <div class="handle" style="left: 50%;">
+                        <div class="handle-line"></div>
+                        <div class="handle-circle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polyline points="15 18 9 12 15 6" />
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polyline points="9 18 15 12 9 6" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <button id="reset-btn" class="btn-secondary">Yeni Fotoğraf Yükle</button>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2024 AI Restorasyon. Tüm hakları saklıdır.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
