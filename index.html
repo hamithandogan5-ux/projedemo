@@ -4,49 +4,215 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Restorasyon - Giriş</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description"
+        content="Yapay zeka ile tarihi yapıları restore edin. Yıkık, harap ve hasarlı yapıların orijinal hallerini keşfedin.">
+    <title>Geçmişi Canlandır — AI Tarihi Yapı Restorasyonu</title>
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <style>
-        .cover-page {
-            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url('assets/cover.png');
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            height: 100vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 2rem;
-        }
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
 
-        .cover-content h1 {
-            font-size: 5rem;
-            margin-bottom: 1rem;
-            text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
-        }
-
-        .cover-content p {
-            font-size: 1.5rem;
-            margin-bottom: 3rem;
-            color: #e5e7eb;
-            max-width: 800px;
-        }
-    </style>
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <div class="cover-page">
-        <div class="cover-content">
-            <h1><span class="gradient-text">Geçmişi Canlandır</span></h1>
-            <p>Eski, yıkık ve harabe yapıları yapay zeka ile saniyeler içinde restore edin. Tarihi yeniden keşfedin.</p>
-            <a href="app.html" class="btn-primary-lg">Hadi Başlayalım</a>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-content">
+            <a href="index.html" class="logo">
+                <svg class="logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 2L4 8V24L16 30L28 24V8L16 2Z" stroke="currentColor" stroke-width="2" />
+                    <path d="M16 10L10 13V19L16 22L22 19V13L16 10Z" fill="currentColor" />
+                    <circle cx="16" cy="16" r="3" fill="#08080C" />
+                </svg>
+                RESTORE AI
+            </a>
+            <div class="nav-links">
+                <a href="#features" class="nav-link">Özellikler</a>
+                <a href="#how-it-works" class="nav-link">Nasıl Çalışır</a>
+                <a href="app.html" class="btn btn-primary">Başla</a>
+            </div>
         </div>
-    </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Background -->
+        <div class="hero-bg">
+            <img src="assets/cover.png" alt="Tarihi yapı" loading="eager">
+        </div>
+
+        <!-- Floating Orbs -->
+        <div class="hero-orbs">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="hero-content">
+            <span class="hero-badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon
+                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                </svg>
+                Yapay Zeka Destekli
+            </span>
+
+            <h1 class="text-display hero-title">
+                <span class="text-gradient">Geçmişi</span><br>
+                Canlandır
+            </h1>
+
+            <p class="text-subtitle hero-subtitle">
+                Yıkık kaleler, harap tapınaklar, unutulmuş saraylar...<br>
+                Yapay zeka ile tarihi yapıların orijinal ihtişamını yeniden keşfedin.
+            </p>
+
+            <div class="hero-actions">
+                <a href="app.html" class="btn btn-primary btn-lg">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                        <polyline points="17 8 12 3 7 8" />
+                        <line x1="12" y1="3" x2="12" y2="15" />
+                    </svg>
+                    Görsel Yükle
+                </a>
+                <a href="#how-it-works" class="btn btn-secondary btn-lg">
+                    Nasıl Çalışır?
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section section" id="features">
+        <div class="container">
+            <div class="features-header">
+                <h2 class="text-title">Neden <span class="text-gold">Restore AI</span>?</h2>
+                <p class="text-subtitle">En gelişmiş yapay zeka teknolojisiyle tarihi keşiflere çıkın</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M12 6V12L16 14" />
+                    </svg>
+                    <h3 class="feature-title">Saniyeler İçinde</h3>
+                    <p class="feature-desc">Gemini 2.5 Flash Image modeli sayesinde yüksek hızda restorasyon.
+                        Sonuçlarınızı anında görün.</p>
+                </div>
+
+                <div class="feature-card">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" />
+                        <path d="M2 17L12 22L22 17" />
+                        <path d="M2 12L12 17L22 12" />
+                    </svg>
+                    <h3 class="feature-title">Tarihsel Doğruluk</h3>
+                    <p class="feature-desc">AI, yapının dönemine ait mimari stilleri ve detayları analiz ederek gerçekçi
+                        restorasyonlar üretir.</p>
+                </div>
+
+                <div class="feature-card">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                        <line x1="12" y1="3" x2="12" y2="21" />
+                        <path d="M3 12H21" />
+                    </svg>
+                    <h3 class="feature-title">Öncesi / Sonrası</h3>
+                    <p class="feature-desc">İnteraktif karşılaştırma slider'ı ile orijinal ve restore edilmiş görüntüyü
+                        yan yana inceleyin.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="steps-section section" id="how-it-works">
+        <div class="container">
+            <div class="features-header">
+                <h2 class="text-title">Nasıl <span class="text-gold">Çalışır</span>?</h2>
+                <p class="text-subtitle">Üç basit adımda tarihle buluşun</p>
+            </div>
+
+            <div class="steps-container">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Görsel Yükleyin</h3>
+                    <p class="step-desc">Yıkık, harap veya hasarlı bir tarihi yapının fotoğrafını yükleyin veya
+                        sürükle-bırak yapın.</p>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">AI Analiz Etsin</h3>
+                    <p class="step-desc">Gemini yapının mimarisini, dönemini ve detaylarını analiz ederek orijinal
+                        halini tasarlar.</p>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Sonucu İndirin</h3>
+                    <p class="step-desc">Öncesi-sonrası karşılaştırmasını görün ve restore edilmiş görseli istediğiniz
+                        formatta indirin.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section">
+        <div class="container">
+            <div class="card-glass" style="padding: var(--space-2xl); text-align: center;">
+                <h2 class="text-title" style="margin-bottom: var(--space-md);">
+                    Tarihi <span class="text-gradient">Yeniden Keşfedin</span>
+                </h2>
+                <p class="text-subtitle" style="margin-bottom: var(--space-xl);">
+                    İlk restorasyonunuz tamamen ücretsiz. Hemen deneyin.
+                </p>
+                <a href="app.html" class="btn btn-primary btn-lg">
+                    Hemen Başla
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="5" y1="12" x2="19" y2="12" />
+                        <polyline points="12 5 19 12 12 19" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <span class="footer-logo">RESTORE AI</span>
+                <p class="footer-text">© 2026 Restore AI. Yapay zeka ile geçmişi geleceğe taşıyoruz.</p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Gizlilik</a>
+                    <a href="#" class="footer-link">Kullanım Şartları</a>
+                    <a href="#" class="footer-link">İletişim</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Navbar Scroll Effect -->
+    <script>
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
 </body>
 
 </html>
